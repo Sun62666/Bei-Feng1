@@ -1,8 +1,8 @@
 
 from fastapi import FastAPI, Query
 from fastapi.middleware.cors import CORSMiddleware
-from kg_service import kg_service
-from llm_service import llm_service # 后面会写
+from api.kg_service import kg_service
+from api.llm_service import llm_service # 后面会写
 from contextlib import asynccontextmanager # 用于定义异步上下文管理器
 
 # 定义 lifespan 事件（启动时执行 startup，关闭时执行 shutdown）

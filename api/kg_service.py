@@ -5,7 +5,7 @@ import os
 # 加载.env文件的配置
 # load_dotenv()
 # 关键：与测试脚本一致，明确加载 backend 目录下的 .env
-env_path = os.path.join(os.path.dirname(__file__), ".env")
+env_path = os.path.join(os.path.dirname(__file__), "../backend/.env")
 load_dotenv(env_path)  # 替换原来的 load_dotenv()
 
 # 连接Neo4j（从.env读取信息）
